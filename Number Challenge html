@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Number Challenge</title>
+</head>
+<body>
+
+<h2>Number Challenge</h2>
+<p>Guess a number (1–10)</p>
+
+<input type="number" id="guess">
+<button onclick="check()">Check</button>
+
+<p id="result"></p>
+
+<script>
+let number = Math.floor(Math.random() * 10) + 1;
+
+function check() {
+  let userGuess = document.getElementById("guess").value;
+
+  if(userGuess == number) {
+    document.getElementById("result").innerText = "🎉 Correct!";
+  } else if(userGuess > number) {
+    document.getElementById("result").innerText = "Too high!";
+  } else {
+    document.getElementById("result").innerText = "Too low!";
+  }
+}
+</script>
+
+</body>
+</html>
